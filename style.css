@@ -1,0 +1,693 @@
+
+/* =====================================
+   BUZIRAYOMBO SECONDARY SCHOOL
+   MAIN STYLESHEET
+===================================== */
+
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #ffffff;
+    color: #222222;
+    line-height: 1.7;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+a {
+    text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+}
+
+
+/* =====================================
+   HEADER
+===================================== */
+
+header {
+    width: 100%;
+    background: #171717;
+    color: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 3px solid #D4AF37;
+}
+
+.header-container {
+    width: 92%;
+    max-width: 1250px;
+    margin: auto;
+    min-height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+
+/* LOGO */
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.logo-area img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.logo-area h2 {
+    color: #D4AF37;
+    font-size: 19px;
+    letter-spacing: 1px;
+}
+
+.logo-area p {
+    font-size: 11px;
+    color: #ffffff;
+    letter-spacing: 2px;
+}
+
+
+/* NAVIGATION */
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 17px;
+}
+
+nav a {
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #D4AF37;
+}
+
+
+/* MOBILE MENU BUTTON */
+
+.menu-toggle {
+    display: none;
+    background: #D4AF37;
+    color: #171717;
+    border: none;
+    padding: 9px 13px;
+    font-size: 23px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* =====================================
+   HOME / HERO SECTION
+===================================== */
+
+.hero {
+    min-height: 570px;
+
+    background:
+    linear-gradient(
+        rgba(0, 0, 0, 0.68),
+        rgba(0, 0, 0, 0.68)
+    ),
+    url("images/school.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero-content {
+    max-width: 850px;
+    color: #ffffff;
+}
+
+.hero-content h1 {
+    font-size: 42px;
+    color: #D4AF37;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+
+/* BUTTONS */
+
+.btn {
+    display: inline-block;
+    background: #D4AF37;
+    color: #171717;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 5px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #171717;
+    color: #D4AF37;
+    outline: 1px solid #D4AF37;
+}
+
+
+/* =====================================
+   GENERAL SECTIONS
+===================================== */
+
+.section {
+    padding: 75px 6%;
+    text-align: center;
+}
+
+.section h2 {
+    color: #171717;
+    font-size: 30px;
+    margin-bottom: 35px;
+    position: relative;
+    padding-bottom: 12px;
+}
+
+.section h2::after {
+    content: "";
+    width: 75px;
+    height: 4px;
+    background: #D4AF37;
+    display: block;
+    margin: 12px auto 0;
+}
+
+.section-intro {
+    max-width: 750px;
+    margin: -15px auto 35px;
+    color: #666666;
+}
+
+
+/* =====================================
+   ABOUT SECTION
+===================================== */
+
+.about-container {
+    max-width: 1150px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+    text-align: left;
+}
+
+.about-image img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.15);
+}
+
+.about-text h3 {
+    font-size: 25px;
+    color: #B18A18;
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    margin-bottom: 15px;
+    color: #555555;
+}
+
+
+/* =====================================
+   ACADEMIC SECTION
+===================================== */
+
+.academic-section {
+    background: #f7f7f7;
+}
+
+
+/* =====================================
+   CARDS
+===================================== */
+
+.cards-container {
+    max-width: 1200px;
+    margin: 30px auto 0;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.info-card {
+    background: #ffffff;
+    padding: 30px 22px;
+    border-radius: 9px;
+    border-top: 4px solid #D4AF37;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+    text-align: center;
+}
+
+.info-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.14);
+}
+
+.info-card h3 {
+    color: #B18A18;
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.info-card p {
+    color: #555555;
+    font-size: 14px;
+}
+
+
+/* =====================================
+   VISION AND MISSION
+===================================== */
+
+.vision-section {
+    background: #f7f7f7;
+}
+
+
+/* =====================================
+   GALLERY
+===================================== */
+
+.gallery-container {
+    max-width: 1200px;
+    margin: 30px auto 0;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery-container img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    border-radius: 9px;
+    border: 3px solid #D4AF37;
+    transition: 0.3s;
+}
+
+.gallery-container img:hover {
+    transform: scale(1.03);
+}
+
+
+/* =====================================
+   REGISTRATION FORMS
+===================================== */
+
+#student-registration {
+    background: #f7f7f7;
+}
+
+form {
+    width: 100%;
+    max-width: 650px;
+    margin: 25px auto;
+    padding: 30px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+    text-align: left;
+}
+
+form label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    font-weight: bold;
+    color: #333333;
+    font-size: 14px;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    outline: none;
+    background: #ffffff;
+    font-size: 14px;
+}
+
+form input:focus,
+form select:focus,
+form textarea:focus {
+    border-color: #D4AF37;
+    box-shadow: 0 0 4px rgba(212,175,55,0.4);
+}
+
+form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+form button {
+    width: 100%;
+    margin-top: 22px;
+}
+
+
+/* =====================================
+   ACCOUNT SECTION
+===================================== */
+
+.account-section {
+    background: #ffffff;
+}
+
+.account-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    align-items: start;
+}
+
+.account-box {
+    background: #f7f7f7;
+    padding: 25px;
+    border-radius: 10px;
+    border-top: 5px solid #D4AF37;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.account-box h3 {
+    color: #B18A18;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.account-box form {
+    box-shadow: none;
+    padding: 10px;
+    margin: 0 auto;
+    background: transparent;
+}
+
+
+/* =====================================
+   MESSAGES
+===================================== */
+
+#studentMessage,
+#registerMessage,
+#loginMessage {
+    margin-top: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+
+/* =====================================
+   STUDENT DASHBOARD
+===================================== */
+
+.dashboard {
+    background: #f7f7f7;
+}
+
+.dashboard-welcome {
+    max-width: 850px;
+    margin: 0 auto 30px;
+    padding: 25px;
+    background: #171717;
+    color: #ffffff;
+    border-left: 5px solid #D4AF37;
+    border-radius: 7px;
+}
+
+.dashboard-welcome h3 {
+    color: #D4AF37;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.logout-btn {
+    margin-top: 35px;
+    background: #b22222;
+    color: #ffffff;
+}
+
+
+/* =====================================
+   CONTACT SECTION
+===================================== */
+
+#contact {
+    background: #ffffff;
+}
+
+#contact p {
+    margin: 10px 0;
+}
+
+
+/* =====================================
+   FOOTER
+===================================== */
+
+footer {
+    background: #171717;
+    color: #ffffff;
+    padding: 40px 20px;
+    text-align: center;
+    border-top: 4px solid #D4AF37;
+}
+
+.footer-content img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    margin: 0 auto 15px;
+}
+
+.footer-content h3 {
+    color: #D4AF37;
+    margin-bottom: 10px;
+}
+
+.footer-content p {
+    font-size: 13px;
+    margin: 8px 0;
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN - TABLETS
+===================================== */
+
+@media screen and (max-width: 1000px) {
+
+    .header-container {
+        flex-wrap: wrap;
+        padding: 15px 0;
+    }
+
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .cards-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =====================================
+   RESPONSIVE DESIGN - PHONES
+===================================== */
+
+@media screen and (max-width: 768px) {
+
+    .header-container {
+        min-height: 75px;
+        flex-wrap: wrap;
+        padding: 10px 0;
+    }
+
+    .logo-area img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .logo-area h2 {
+        font-size: 15px;
+    }
+
+    .logo-area p {
+        font-size: 9px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+        padding: 15px;
+        background: #222222;
+        gap: 0;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    nav a {
+        display: block;
+        width: 100%;
+        padding: 12px;
+        border-bottom: 1px solid #444444;
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 430px;
+    }
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
+
+    .hero-content p {
+        font-size: 15px;
+    }
+
+    .section {
+        padding: 50px 5%;
+    }
+
+    .section h2 {
+        font-size: 24px;
+    }
+
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .about-image img {
+        height: 250px;
+    }
+
+    .cards-container {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-container img {
+        height: 250px;
+    }
+
+    .account-container {
+        grid-template-columns: 1fr;
+    }
+
+    form {
+        padding: 20px;
+    }
+
+    .dashboard-welcome h3 {
+        font-size: 20px;
+    }
+
+}
+
+
+/* =====================================
+   SMALL PHONES
+===================================== */
+
+@media screen and (max-width: 380px) {
+
+    .logo-area h2 {
+        font-size: 13px;
+    }
+
+    .hero-content h1 {
+        font-size: 23px;
+    }
+
+    .section h2 {
+        font-size: 21px;
+    }
+
+    .btn {
+        padding: 11px 18px;
+        font-size: 13px;
+    }
+
+}
+/* HIDE DASHBOARD BEFORE LOGIN */
+
+#dashboard {
+    display: none;
+}
